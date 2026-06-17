@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rust Server</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo" data-edit="serverName">Wasteland Rust</div>
+      <button id="editBtn">Edit Mode</button>
+    </nav>
+
+    <section class="hero-content">
+      <h1 data-edit="headline">Survive. Raid. Dominate.</h1>
+      <p data-edit="tagline">Join our Rust server for active admins, balanced gameplay, custom events, and weekly wipes.</p>
+      <div class="buttons">
+        <a class="btn primary" data-edit="connectLink" href="steam://connect/127.0.0.1:28015">Connect Now</a>
+        <a class="btn" data-edit="discordLink" href="https://discord.gg/yourserver">Join Discord</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="card server-info">
+      <h2>Server Info</h2>
+      <div class="grid">
+        <div><strong>Name</strong><span data-edit="infoName">Wasteland Rust 2x</span></div>
+        <div><strong>IP</strong><span data-edit="ip">127.0.0.1:28015</span></div>
+        <div><strong>Wipe</strong><span data-edit="wipe">Every Friday</span></div>
+        <div><strong>Map Size</strong><span data-edit="map">3500</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Rules</h2>
+      <ul>
+        <li data-edit="rule1">No cheating, scripting, or exploiting.</li>
+        <li data-edit="rule2">No racism, hate speech, or harassment.</li>
+        <li data-edit="rule3">Respect staff decisions.</li>
+        <li data-edit="rule4">No VPN abuse or ban evasion.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Features</h2>
+      <div class="features">
+        <div data-edit="feature1">2x Gather Rate</div>
+        <div data-edit="feature2">Fast Smelting</div>
+        <div data-edit="feature3">Active Admins</div>
+        <div data-edit="feature4">Custom Events</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Announcements</h2>
+      <p data-edit="announcement">Next wipe is Friday at 18:00. Join Discord for updates.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p data-edit="footer">© 2026 Wasteland Rust. Not affiliated with Facepunch Studios.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: #f5f5f5;
+}
+
+.hero {
+  min-height: 70vh;
+  background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.8)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  padding: 24px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff7a1a;
+}
+
+#editBtn {
+  border: 0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero-content {
+  max-width: 780px;
+  margin: 120px auto 0;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: clamp(42px, 8vw, 86px);
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 20px;
+  color: #ddd;
+}
+
+.buttons {
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 14px 22px;
+  color: white;
+  border: 1px solid #ff7a1a;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn.primary {
+  background: #ff7a1a;
+  color: #111;
+}
+
+main {
+  max-width: 1100px;
+  margin: -60px auto 40px;
+  padding: 0 20px;
+}
+
+.card {
+  background: #181818;
+  border: 1px solid #2d2d2d;
+  border-radius: 18px;
+  padding: 26px;
+  margin-bottom: 22px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+
+h2 {
+  color: #ff7a1a;
+}
+
+.grid, .features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.grid div, .features div {
+  background: #222;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.grid strong {
+  display: block;
+  color: #aaa;
+  margin-bottom: 8px;
+}
+
+li {
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #aaa;
+}
+
+.editing [data-edit] {
+  outline: 2px dashed #ff7a1a;
+  background: rgba(255, 122, 26, .12);
+  cursor: text;
+}
+
+.save-panel {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  display: none;
+  gap: 8px;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.editing .save-panel {
+  display: flex;
+}
+
+.save-panel button {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+  font-weight: bold;
+}
